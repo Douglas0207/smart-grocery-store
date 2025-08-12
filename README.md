@@ -8,17 +8,7 @@ A comprehensive grocery store management system built with React, TypeScript, an
 - Point-of-sale billing system with invoice generation
 - Comprehensive reports and analytics with Chart.js
 - Responsive design with Tailwind CSS
-- Type-safe APIs with Drizzle ORM
-
-## Tech Stack
-- **Frontend**: React 18, TypeScript, Vite, TailwindCSS, shadcn/ui
-- **Backend**: Express.js, TypeScript
-- **Database**: PostgreSQL with Drizzle ORM
-- **State Management**: TanStack Query, React Context
-- **UI Components**: Radix UI primitives with shadcn/ui
-
-## Getting Started
-```bash
+- Type-safe APIs with D
 npm install
 npm run dev
 - Cashier: cashier@store.com / cashier123
