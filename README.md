@@ -27,5 +27,3 @@ npm run dev
 - Admin: admin@store.com / admin123
 - Manager: manager@store.com / manager123  
 - Cashier: cashier@store.com / cashier123
-
-Built with ❤️ on Replit
