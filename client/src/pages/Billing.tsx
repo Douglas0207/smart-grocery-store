@@ -49,7 +49,16 @@ export default function Billing() {
   const queryClient = useQueryClient();
 
   const { data: products = [], isLoading } = useQuery<any[]>({
-    queryKey: ['/api/products', { search: searchQuery, category: selectedCategory }],
+    queryKey: ['/api/products', searchQuery, selectedCategory],
+    queryFn: async () => {
+      const params = new URLSearchParams();
+      if (searchQuery) params.set('search', searchQuery);
+      if (selectedCategory && selectedCategory !== 'all') params.set('category', selectedCategory);
+      
+      const response = await fetch(`/api/products?${params.toString()}`);
+      if (!response.ok) throw new Error('Failed to fetch products');
+      return response.json();
+    },
   });
 
   const saleMutation = useMutation({
@@ -114,10 +123,10 @@ export default function Billing() {
 
   return (
     <>
-      <Header 
-        title="Billing & POS"
-        description="Fast and efficient point of sale system"
-      />
+      <div className="mb-6">
+        <h1 className="text-3xl font-bold text-gray-900">Point of Sale - Billing System</h1>
+        <p className="text-gray-600">Process sales and manage transactions</p>
+      </div>
       
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Product Search & Selection */}

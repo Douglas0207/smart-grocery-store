@@ -87,10 +87,10 @@ export default function Inventory() {
 
   return (
     <>
-      <Header 
-        title="Inventory Management"
-        description="Manage your product inventory and stock levels"
-      />
+      <div className="mb-6">
+        <h1 className="text-3xl font-bold text-gray-900">Inventory Management</h1>
+        <p className="text-gray-600">Manage your product inventory and stock levels</p>
+      </div>
       
       <div className="space-y-6">
         {/* Action Bar */}

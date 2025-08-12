@@ -50,7 +50,7 @@ ChartJS.register(
 export default function Reports() {
   const [reportType, setReportType] = useState('sales');
   const [dateRange, setDateRange] = useState('week');
-  const [selectedCategory, setSelectedCategory] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('all');
 
   const { data: salesReport } = useQuery({
     queryKey: ['/api/reports', dateRange],
@@ -126,10 +126,10 @@ export default function Reports() {
 
   return (
     <>
-      <Header 
-        title="Reports & Analytics"
-        description="Comprehensive insights into your business performance"
-      />
+      <div className="mb-6">
+        <h1 className="text-3xl font-bold text-gray-900">Reports & Analytics</h1>
+        <p className="text-gray-600">Comprehensive insights into your business performance</p>
+      </div>
       
       <div className="space-y-6">
         {/* Report Filters */}
@@ -172,7 +172,7 @@ export default function Reports() {
                     <SelectValue placeholder="All Categories" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All Categories</SelectItem>
+                    <SelectItem value="all">All Categories</SelectItem>
                     {categories.map((category) => (
                       <SelectItem key={category} value={category}>
                         {category}

@@ -11,7 +11,6 @@ export default function Layout({ children }: LayoutProps) {
     <div className="min-h-screen flex bg-gray-50">
       <Sidebar />
       <div className="flex-1 overflow-hidden">
-        <Header />
         <main className="p-6 overflow-y-auto h-full">
           {children}
         </main>
