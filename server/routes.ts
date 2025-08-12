@@ -105,11 +105,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
         products = await storage.searchProducts(search as string);
       }
 
-      if (category && category !== "") {
+      if (category && category !== "" && category !== "all") {
         products = products.filter(p => p.category.toLowerCase() === (category as string).toLowerCase());
       }
 
-      if (status) {
+      if (status && status !== "all") {
         if (status === "low-stock") {
           products = products.filter(p => p.stock <= p.minStock);
         } else if (status === "out-of-stock") {
