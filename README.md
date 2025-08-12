@@ -21,9 +21,4 @@ A comprehensive grocery store management system built with React, TypeScript, an
 ```bash
 npm install
 npm run dev
-```
-
-## Authentication
-- Admin: admin@store.com / admin123
-- Manager: manager@store.com / manager123  
 - Cashier: cashier@store.com / cashier123
