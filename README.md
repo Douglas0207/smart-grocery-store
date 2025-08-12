@@ -7,8 +7,3 @@ A comprehensive grocery store management system built with React, TypeScript, an
 - Real-time inventory management with low stock alerts
 - Point-of-sale billing system with invoice generation
 - Comprehensive reports and analytics with Chart.js
-- Responsive design with Tailwind CSS
-- Type-safe APIs with D
-npm install
-npm run dev
-- Cashier: cashier@store.com / cashier123
